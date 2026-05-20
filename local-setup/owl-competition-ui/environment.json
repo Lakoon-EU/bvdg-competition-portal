@@ -1,6 +1,0 @@
-{
-  "environment": "local",
-  "leagueCompetitionApiUrl": "localhost:8080",
-  "genesisConnectorApiUrl": "localhost:8081",
-  "protocol": "http"
-}
